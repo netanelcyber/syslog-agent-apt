@@ -1,0 +1,22 @@
+Package: syslog-agent
+Architecture: all
+Version: 1.0.0-1
+Priority: optional
+Section: admin
+Maintainer: syslog-agent maintainers <root@localhost>
+Installed-Size: 4876
+Depends: python3 (>= 3.11)
+Suggests: rsyslog
+Filename: pool/main/s/syslog-agent/syslog-agent_1.0.0-1_all.deb
+Size: 546300
+MD5sum: 43bb174f322b2071bd35248efa12cbdb
+SHA1: 337b96b0af24132b9d11aaa1190d0613f52b183a
+SHA256: 316834893a88644f1c9c338001fb258567d656f8b70643af6cd0e4ad568d5188
+SHA512: 87e05b84a15b33cb65d5c00f1988800692d7282bd356cb98190c4935ff561e2aabc5ba5918c9266745c7029efadd2976aec654571e460dbce22bfe178e552cf6
+Description: syslog receiver with entity correlation, shipping to a remote NoSQL store
+ Receives syslog over UDP, TCP and TLS and tails log files, parses RFC 5424/3164,
+ extracts entities (IPs, users, hosts, processes, domains, hashes), builds a graph of
+ their relationships with a link strength of 1-10, raises alerts on suspicious
+ relationships (MITRE ATT&CK mapped), and stores logs, alerts and the graph in
+ MongoDB (default) or Elasticsearch/OpenSearch over TLS, with an on-disk buffer.
+

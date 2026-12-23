@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>syslog-agent APT repository</title>
+<style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;line-height:1.5}pre{background:#f4f4f4;padding:1rem;overflow-x:auto}</style></head>
+<body>
+<h1>syslog-agent APT repository</h1>
+<p>Signed APT repository for <b>syslog-agent</b>: a syslog receiver (UDP, TCP, TLS, files) that extracts entities,
+builds a relationship graph with link strength 1-10, flags suspicious relationships (MITRE ATT&amp;CK mapped),
+and stores everything in MongoDB or Elasticsearch/OpenSearch. Debian 12+ and Ubuntu 24.04+.</p>
+<h2>Install</h2>
+<pre>curl -fsSL https://netanelcyber.github.io/syslog-agent-apt/install.sh | sudo sh</pre>
+<p>Or step by step:</p>
+<pre>sudo install -d /etc/apt/keyrings
+sudo curl -fsSL https://netanelcyber.github.io/syslog-agent-apt/syslog-agent-archive-keyring.gpg -o /etc/apt/keyrings/syslog-agent-archive-keyring.gpg
+sudo curl -fsSL https://netanelcyber.github.io/syslog-agent-apt/syslog-agent.sources -o /etc/apt/sources.list.d/syslog-agent.sources
+sudo apt update &amp;&amp; sudo apt install syslog-agent</pre>
+<h2>Configure</h2>
+<pre>sudoedit /etc/syslog-agent/agent.env     # SYSLOG_AGENT_MONGO_URI=...
+sudoedit /etc/syslog-agent/config.toml
+sudo systemctl enable --now syslog-agent</pre>
+<p>Repository signing key fingerprint: <code>AF955DF4F443C277F10A054B34DFDDB30889F9E2</code></p>
+</body></html>
